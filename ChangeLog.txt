@@ -1,3 +1,17 @@
+[Mon Aug 24 10:55:06 PM +07 2026]
+
+So, here's my progress of UTG/Linux Garfield 14 Pre-alpha
+
+WORK IN PROGRESS:
+ * calamares-settings-garfield --> (Building)
+ * Archive Rolling ISO on SourceForge --> (Not yet, but we'll archive in 8 days)
+ * README.txt on SourceForge as Clean Install warning --> (Not Yet)
+ * Enable forky-backports repositories --> (We'll do after building calamares-settings-garfield)
+ * Writing changelogs of Pre-alpha release --> (Not yet)
+ * Adding LXQt Desktop --> (Maybe we'll do)
+
+That's it :-)
+
 [Fri Aug 21 08:40:37 +07 2026]
 
 So, November 2026 was an old schedule for discontinuing UTG/Linux Garfield Rolling
