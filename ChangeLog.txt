@@ -7,8 +7,9 @@ WORK IN PROGRESS:
  * Archive Rolling ISO on SourceForge --> (Not yet, but we'll archive in 8 days)
  * README.txt on SourceForge as Clean Install warning --> (Not Yet)
  * Enable forky-backports repositories --> (We'll do after building calamares-settings-garfield)
- * Writing changelogs of Pre-alpha release --> (Not yet)
  * Adding LXQt Desktop --> (Maybe we'll do)
+ * Using fish shell by default -->> (Not Yet)
+ * QA Testing --> (Not yet, but we gonna test on my actual Laptop)
 
 That's it :-)
 
